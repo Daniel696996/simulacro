@@ -1,0 +1,18 @@
+:root {
+    --bg-main: #000;
+    --bg-card: #fff;
+    --accent: #007bff;
+    --text-primary: #333;
+    --text-muted: #666;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+}
